@@ -4,6 +4,8 @@ OnboardingMate is an AI-driven onboarding assistant built with **Salesforce Agen
 
 Instead of navigating multiple systems and documents, users can interact with a single intelligent assistant to track progress, complete tasks, ask questions, and resolve issues in real time.
 
+Demo: https://www.youtube.com/watch?v=jHKekn8v61Y
+
 ---
 
 ## 🎯 Problem
