@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Permission Set to grant access to Analytics and Visualization agent</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Analytics and Visualization Access</label>
+</PermissionSet>

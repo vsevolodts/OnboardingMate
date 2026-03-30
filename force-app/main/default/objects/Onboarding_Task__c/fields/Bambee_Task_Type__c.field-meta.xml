@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bambee_Task_Type__c</fullName>
+    <externalId>false</externalId>
+    <label>Task Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>onboarding-admin</fullName>
+                <default>false</default>
+                <label>Admin Task</label>
+            </value>
+            <value>
+                <fullName>onboarding-user</fullName>
+                <default>false</default>
+                <label>User Task</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
